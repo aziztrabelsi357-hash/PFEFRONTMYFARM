@@ -1,0 +1,42 @@
+# Ignore node_modules and build output
+node_modules/
+dist/
+build/
+
+# Ignore environment and config files
+.env
+.env.*
+
+# Ignore OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Ignore all src files except Login, Register, and DogPage
+src/*
+!src/pages/Login.jsx
+!src/pages/Register.jsx
+!src/pages/DogPage.jsx
+!src/components/Navbar.jsx
+!src/components/Sidebar.jsx
+!src/components/AboutUsSection.jsx
+!src/components/TopSection.jsx
+!src/hooks/
+!src/services/
+
+# Allow index.html and package.json
+!index.html
+!package.json
+
+# Ignore everything else in src except the above
+!src/
+!src/pages/
+
+# Ignore public assets
+public/
+
+# Ignore README and configs
+README.md
+tailwind.config.js
+postcss.config.js
+vite.config.js
