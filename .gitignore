@@ -8,11 +8,6 @@ build/
 .env.*
 
 # Ignore OS and IDE files
-.DS_Store
-Thumbs.db
-.vscode/
-
-# Ignore all src files except Login, Register, and DogPage
 src/*
 !src/pages/Login.jsx
 !src/pages/Register.jsx
@@ -21,13 +16,22 @@ src/*
 !src/components/Sidebar.jsx
 !src/components/AboutUsSection.jsx
 !src/components/TopSection.jsx
+!src/hooks/**
+!src/services/**
+!src/components/Sidebar.jsx
+!src/components/Navbar.jsx
+!src/components/AboutUsSection.jsx
+src/pages/*
+!src/pages/Login.jsx
+!src/pages/Register.jsx
+!src/pages/DogPage.jsx
+!src/components/TopSection.jsx
 !src/hooks/
 !src/services/
 
 # Allow index.html and package.json
 !index.html
-!package.json
-
+!src/
 # Ignore everything else in src except the above
 !src/
 !src/pages/
